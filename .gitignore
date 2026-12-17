@@ -1,0 +1,37 @@
+# Virtual environments
+cricketshot/
+venv/
+.venv/
+env/
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Environment variables & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# IDE & editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS artifacts
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Streamlit & logs
+.streamlit/secrets.toml
+*.log

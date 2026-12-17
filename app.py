@@ -251,8 +251,8 @@ def classy_sentence(label, conf):
 # -----------------------------------------------------
 # Cached Model Loader
 # -----------------------------------------------------
-@st.cache_resource
-def _load_model_singleton(weights_path="model.h5"):
+@st.experimental_singleton
+def _load_model_singleton(weights_path="models/model.h5"):
     return load_model(weights_path)
 
 # Load model once silently
